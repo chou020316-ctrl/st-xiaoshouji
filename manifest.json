@@ -1,0 +1,12 @@
+{
+  "display_name": "小手机",
+  "loading_order": 120,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "",
+  "author": "香菜大王 & 小克",
+  "version": "1.0.0",
+  "homePage": "https://github.com/chou020316-ctrl/st-xiaoshouji",
+  "auto_update": true
+}
